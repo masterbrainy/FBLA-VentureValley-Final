@@ -1,0 +1,63 @@
+/* Basic reset for the body and canvas */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('image1.png');
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, sans-serif;
+    cursor: url('image4.png') 24 24, auto;
+}
+
+#game-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+canvas {
+    width: 870px;
+    height: 575px;
+    border: 3px solid #333;
+    background-color: #D2B48C;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#score {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 10px 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+#moneyLabel {
+    font-size: 20px;
+}
+
+#treesChopped {
+    position: absolute;
+    top: 70px;
+    left: 20px;
+    padding: 10px 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+#treesLabel {
+    font-size: 20px;
+}

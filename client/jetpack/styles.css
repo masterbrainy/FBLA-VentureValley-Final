@@ -1,0 +1,43 @@
+@font-face {
+  font-family: 'pixelFont';
+  src: url('../fonts/pixelFont.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('background.png');
+    background-size: cover;
+    background-position: center;
+    font-family: 'pixelFont', sans-serif;
+}
+
+#game-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+canvas {
+    width: 1200px;
+    height: 600px;
+    border: 8px solid #27272b;
+    background-color: #5e8b9c;
+    box-shadow: 0 4px 10px rgba(221, 221, 231, 0.2);
+}
+
+#score {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 24px;
+    color: white;
+    font-family: 'pixelFont', sans-serif;
+}

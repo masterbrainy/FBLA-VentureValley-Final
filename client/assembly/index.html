@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assembly Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="assembly-panel">
+        <canvas id="tableCanvas"></canvas>
+        <img id="battery" src="battery.png">
+        <img id="coils" src="coils.png">
+        <img id="gps" src="gps.png">
+        <img id="decahedron" src="decahedron.png">
+        <img id="bluebulb" src="bluebulb.png">
+        <img id="greencube" src="greencube.png">
+        <img id="purplegem" src="purplegem.png">
+        <img id="system" src="system.png">
+
+    </div>
+    <div id="message" style="
+        position: absolute;
+        top: 40%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color: rgba(0, 0, 0, 0.8);
+        padding: 20px 40px;
+        border: 3px solid white;
+        border-radius: 12px;
+        font-size: 36px;
+        font-family: 'pixelFont', sans-serif;
+        color: white;
+        display: none;
+        z-index: 10;
+        text-align: center;
+"></div>
+    <canvas id="canvas" width="875" height="600"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>
